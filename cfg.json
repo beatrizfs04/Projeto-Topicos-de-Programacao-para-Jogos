@@ -1,0 +1,94 @@
+{
+    "Player": {
+        "width": 10,
+        "height": 20,
+        "color": "red",
+        "health": 100,
+        "coyote_time": 150,
+        "max_jumps": 2
+    },
+
+    "Enemy": {
+        "health": 50
+    },
+
+    "Bullet": {
+        "damage": 25
+    },
+
+    "PlayerStates": {
+        "IDLE": "IDLE",
+        "MOVING":  "MOVING",
+        "JUMPING": "JUMPING"
+    },
+
+    "Screen": {
+        "width": 800,
+        "height": 600
+    },
+
+    "Pickups": {
+        "width": 16,
+        "height": 16,
+        "color": "green"
+    },
+
+    "Multipliers":{
+        "doorwidth": 64,
+        "doorheight": 64,
+        "background_speed": 0.5,
+        "music_volume": 0.8
+    },
+
+    "ColorKey": {
+        "wall": [255, 0, 0],
+        "platform": [64, 255, 0],
+        "health": [0, 159, 255],
+        "key": [167, 0, 255],
+        "door": [255, 0, 119],
+        "enemy": [0, 255, 217],
+        "player_spawn": [0, 0, 255]
+    },
+
+    "Path": {
+        "backgrounds": "resources/backgrounds/background.png",
+        "pickups": "resources/pickups/1.png", 
+        "coin": "resources/pickups/2.png",
+        "heal": "resources/pickups/6.png",
+        "door": "resources/tiles/Door.png",
+        "player_bullet": "resources/pickups/4.png", 
+        "enemy_bullet": "resources/enemies/1/Cannonball1.png",
+        "platform": "resources/tiles/Platform.png",
+        
+        "levels": [
+            "resources/levels/1.png",
+            "resources/levels/2.png"
+        ],
+
+        "Sounds": {
+            "atk": "resources/sounds/atk.wav",
+            "jump": "resources/sounds/jump.wav"
+        },
+
+        "Music": {
+            "background": "resources/sounds/background.wav"
+        },
+
+        "enemy1_anims": [{
+            "attack":"resources/enemies/1/Attack.png",
+            "bullet_anims": [{
+                "start":"resources/enemies/1/Cannonball1.png",
+                "moving":"resources/enemies/1/Cannonball2.png"
+            }],
+            "Hit":"resources/enemies/1/Hit.png",
+            "Idle":"resources/enemies/1/Idle.png",
+            "Walk":"resources/enemies/1/Walk.png"
+        }],
+        "player_anims": [{
+            "idle":"resources/player/Idle.png",
+            "Walk":"resources/player/Run.png",
+            "jump":"resources/player/Jump.png",
+            "dead":"resources/player/Hit.png"
+        }]
+    }
+}
