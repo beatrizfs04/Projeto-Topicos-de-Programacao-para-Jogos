@@ -28,7 +28,7 @@ Este projeto foi realizado por 2 alunos do Mestrado de Desenvolvimento de Jogos 
 - pygame
 
 ## Como inicializar o projeto?
-python "```setup.py```"
+Correndo, no terminnal, "```python setup.py```", no diretório.
 
 ## Video de Demonstração:
 https://github.com/user-attachments/assets/c4940d66-80f0-4ad7-ba29-9d44d18fb9ca
